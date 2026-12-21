@@ -28,7 +28,7 @@ A comprehensive system for managing farmers, fields, harvests, payments, and rep
     ├── package.json         # Frontend dependencies
     └── README.md            # Frontend documentation
 ```
-
+.
 ## Technology Stack
 
 ### Frontend
